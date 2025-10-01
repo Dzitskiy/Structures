@@ -24,7 +24,7 @@
             DayOfWeek invalidDay = (DayOfWeek)invalidDayNumber;
             Console.WriteLine($"Day number {invalidDayNumber} corresponds to: {invalidDay} (not defined in enum)");
 
-
+            /**/
             int directionValue = 5; // 0=North, 1=East, 2=South, 3=West
 
             if (Enum.IsDefined(typeof(Direction), directionValue))
@@ -52,9 +52,10 @@
             string dayString = today.ToString();    
             Console.WriteLine($"String representation of today is: {dayString}");
 
-            string input = "Saturday";
+            string input = Console.ReadLine();
             var inputDay = (DayOfWeek)Enum.Parse(typeof(DayOfWeek), input);
             Console.WriteLine($"Parsed string '{input}' to enum: {inputDay}");
+            /**/
 
             input = "Holiday";
             DayOfWeek inputDayOfWeek;
@@ -65,9 +66,7 @@
             else
             {
                 Console.WriteLine($"'{input}' is not a valid DayOfWeek");
-            }
-
-
+            }           
         }
     }
 }

@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace Structures
 {
-    public struct Rectangle
+    public struct Rectangle : IShape
     {
         public int Width { get; set; }
         public int Height { get; set; }
@@ -22,4 +22,9 @@ namespace Structures
             return Width * Height;
         }
     }
+    public interface  IShape 
+    {
+        public int Area();
+    }
+
 }
